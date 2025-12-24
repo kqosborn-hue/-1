@@ -1,0 +1,18 @@
+
+export const COLORS = {
+  EMERALD: '#004d3d',
+  GOLD: '#D4AF37',
+  RUBY: '#9b111e',
+  SAPPHIRE: '#0f52ba',
+  WHITE: '#ffffff'
+};
+
+export const SETTINGS = {
+  FOLIAGE_COUNT: 15000,
+  ORNAMENT_COUNT: 200,
+  POLAROID_COUNT: 12,
+  TRANSITION_SPEED: 0.05,
+  TREE_HEIGHT: 12,
+  TREE_RADIUS: 5,
+  CHAOS_RADIUS: 15,
+};
